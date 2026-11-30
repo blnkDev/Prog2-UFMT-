@@ -1,0 +1,23 @@
+Questao 10 - Regras e boas praticas na sobrecarga
+
+(a) Criar um operador novo (ex: ** ou <>): NAO e permitido. So da pra
+    sobrecarregar operadores que ja existem na linguagem.
+
+(b) Alterar a precedencia do +: NAO e permitido. A sobrecarga muda so o
+    que o operador faz, a precedencia, a associatividade e a quantidade
+    de operandos continuam iguais. Ex: a + b * c sempre faz b * c primeiro.
+
+(c) Sobrecarregar a soma entre objetos de uma classe propria: PERMITIDO.
+    E o uso normal, como no Vetor3D da questao 9.
+
+(d) Redefinir a soma entre dois int: NAO e permitido. Pelo menos um dos
+    operandos tem que ser de um tipo definido pelo usuario (classe, struct
+    ou enum). Os tipos primitivos nao podem ter os operadores mudados.
+
+(e) Usar + para excluir registros: o compilador ACEITA (se for numa classe
+    propria), mas e uma pessima pratica. Pelo principio da menor surpresa,
+    o operador deve fazer o que todo mundo espera dele, e + significa
+    somar/juntar. Quem le "lista + 5" nunca vai imaginar que um registro
+    foi apagado. Isso deixa o codigo confuso, facilita bugs (a pessoa usa
+    achando que soma e perde dados) e dificulta a manutencao. O certo e
+    usar um metodo com nome claro, tipo lista.remover(5).

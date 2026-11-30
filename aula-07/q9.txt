@@ -1,0 +1,8 @@
+Pessoa.h declara a classe Pessoa, seus atributos e os prototipos dos metodos. A protecao com #ifndef, #define e #endif evita que o cabecalho seja incluido mais de uma vez na mesma unidade de compilacao.
+
+main.cpp inclui Pessoa.h para que o compilador conheca a classe e os metodos usados no programa. A implementacao desses metodos fica em Pessoa.cpp.
+
+O linker liga os arquivos objeto gerados na compilacao e resolve as referencias entre eles. Assim, a chamada feita no main e ligada a implementacao em Pessoa.cpp, formando o executavel.
+
+Dentro da pasta q8, execute:
+g++ main.cpp Pessoa.cpp -o programa

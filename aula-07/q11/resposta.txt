@@ -1,0 +1,11 @@
+Uma versao sem encapsulamento seria:
+
+class Aluno {
+public:
+    string nome;
+    double nota;
+};
+
+Nessa versao, qualquer trecho do programa poderia atribuir uma nota negativa ou maior que 10 diretamente ao atributo nota.
+
+A versao reescrita esta no main.cpp. Os atributos sao privados, a leitura usa getters e as alteracoes usam setters. O setter de nota aceita apenas valores de 0 a 10 e o setter de nome rejeita uma string vazia. Quando um valor invalido e informado, o valor anterior e mantido. Isso preserva a integridade dos dados porque as alteracoes precisam passar pelas validacoes da classe.
