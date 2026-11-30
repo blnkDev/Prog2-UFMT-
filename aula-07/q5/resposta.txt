@@ -1,0 +1,4 @@
+Os atributos codigo, descricao e preco sao privados.
+Se inserir produto.preco = -5; dentro do main, o compilador rejeita o acesso porque preco e privado.
+O mesmo acontece ao tentar acessar produto.codigo ou produto.descricao diretamente.
+A leitura e feita pelos getters. A alteracao do preco e feita por setPreco, que rejeita valores menores ou iguais a zero.

@@ -1,0 +1,5 @@
+Personagens: Scorpion, Sub-Zero, Raiden, Liu Kang, Sonya Blade, Kano
+
+Extras feitos: barra de vida ASCII, defesa, esquiva, critico, combo (Liu Kang),
+queimadura e atordoamento, Fatality (oponente com 15% de vida ou menos),
+3 dificuldades de CPU, placar de vitorias salvo em placar.txt.
