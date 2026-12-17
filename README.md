@@ -12,6 +12,7 @@ Repositório destinado ao armazenamento das minhas atividades realizadas durante
 | [aula-07](aula-07) | Lista da Aula 7 |
 | [aula-08](aula-08) | Lista da Aula 8 |
 | [aula-10](aula-10) | Lista da Aula 10 |
+| [aula-11](aula-11) | Lista da Aula 11 |
 | [trabalho-1](trabalho-1) | Trabalho 1 |
 | [trabalho-2](trabalho-2) | Trabalho 2 – Mortal Kombat por turnos (`compilar.bat`) |
 
